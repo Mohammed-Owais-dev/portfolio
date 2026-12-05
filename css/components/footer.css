@@ -1,0 +1,4 @@
+.footer{border-top:1px solid var(--line);padding:34px 0;font-size:.95rem}
+.footer__in{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
+.footer nav{display:flex;flex-wrap:wrap;gap:8px 24px;font-weight:600}
+.footer nav a:hover{color:var(--head)}

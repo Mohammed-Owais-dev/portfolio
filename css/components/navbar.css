@@ -1,0 +1,13 @@
+.nav{position:sticky;top:0;z-index:50;background:var(--nav-bg);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav__in{display:flex;align-items:center;justify-content:space-between;height:72px}
+.nav__logo{display:flex;align-items:center;gap:11px;font:700 1.35rem var(--font-head);color:var(--head);letter-spacing:-.02em}
+.logo__mark{flex:none;border-radius:11px}
+.nav__links{display:flex;align-items:center;gap:30px;font-weight:600}
+.nav__links a:not(.btn){position:relative;padding:4px 0}
+.nav__links a:not(.btn):hover,.nav__links a[aria-current]{color:var(--head)}
+.nav__links a[aria-current]::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;background:var(--violet-2)}
+.nav__links .btn{padding:.6rem 1.4rem}
+.nav__toggle{display:none;background:none;border:0;color:var(--head);font-size:1.7rem;cursor:pointer}
+.theme-btn{width:40px;height:40px;display:grid;place-items:center;padding:0;border:1px solid var(--line);border-radius:50%;background:transparent;color:var(--head);cursor:pointer;transition:border-color .2s,color .2s}
+.theme-btn:hover{border-color:var(--violet-2);color:var(--violet-2)}
+[data-theme="dark"] .ico-moon,[data-theme="light"] .ico-sun{display:none}

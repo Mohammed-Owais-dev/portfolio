@@ -1,0 +1,13 @@
+:root{
+  --bg:#0a0a1f;--bg2:#10102b;--card:#15153a;--line:rgba(255,255,255,.11);
+  --head:#ffffff;--text:#b9b8d9;--violet:#7c5cff;--violet-2:#a592ff;
+  --gold:#ffc247;--gold-d:#f0a91c;--on-gold:#1a1204;--nav-bg:rgba(10,10,31,.78);
+  --font-head:'Syne','Trebuchet MS',sans-serif;
+  --font-body:'Instrument Sans','Segoe UI',sans-serif;
+  --font-code:Consolas,'SF Mono',Menlo,monospace;
+  --r-sm:10px;--r-md:18px;--r-lg:26px;--r-pill:999px;--wrap:1160px;
+}
+[data-theme="light"]{
+  --bg:#f6f5ff;--bg2:#ffffff;--card:#ffffff;--line:rgba(10,10,31,.12);
+  --head:#0a0a1f;--text:#4b4a6d;--violet:#5b3fe6;--violet-2:#5b3fe6;--nav-bg:rgba(246,245,255,.82);
+}
