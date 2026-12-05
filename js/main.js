@@ -31,3 +31,6 @@ document.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click'
   b.classList.add('done'); b.setAttribute('aria-label', 'Email copied'); b.title = 'Copied!';
   setTimeout(() => { b.classList.remove('done'); b.setAttribute('aria-label', 'Copy email address'); b.title = 'Copy email'; }, 2000);
 }));
+
+// 404 "go back" link
+document.querySelectorAll('[data-back]').forEach(b => b.addEventListener('click', () => history.length > 1 ? history.back() : (location.href = '/')));

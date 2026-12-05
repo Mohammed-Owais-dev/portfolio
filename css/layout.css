@@ -33,3 +33,5 @@
 .progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--gold);z-index:100}
 .to-top{position:fixed;right:16px;bottom:16px;width:46px;height:46px;border-radius:50%;border:0;background:var(--violet);color:#fff;font-size:1.2rem;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:60}
 .to-top.show{opacity:1;pointer-events:auto}.to-top:hover{transform:translateY(-3px)}
+.back-link{background:none;border:0;color:var(--violet-2);font-weight:600;cursor:pointer;padding:6px 0}
+.back-link:hover{color:var(--head)}
